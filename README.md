@@ -26,8 +26,8 @@ Sou movido pela curiosidade técnica e pela resolução de problemas, sentindo-m
   
   <tbody align="center">
     <tr>
-      <td><img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, Spring, JavaScript, TypeScript"/></td>
-      <td><img src="https://skillicons.dev/icons?i=mysql,postgres,redis,dynamodb" alt="MySQL, PostgreSQL, Redis, DynamoDB"/></td>
+      <td><img src="https://skillicons.dev/icons?i=cs,js,ts" alt="csharp, Spring, JavaScript, TypeScript"/></td>
+      <td><img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL, PostgreSQL"/></td>
     </tr>
   </tbody>
   
@@ -40,7 +40,7 @@ Sou movido pela curiosidade técnica e pela resolução de problemas, sentindo-m
   
    <tbody align="center">
     <tr>
-      <td><img src="https://skillicons.dev/icons?i=spring,nodejs,express,nest,react,aws,docker,githubactions" alt="Spring, NodeJS, Express, Nest, Docker, GitHub Actions"/></td>
+      <td><img src="https://skillicons.dev/icons?i=dotnet,nodejs,react,aws,docker,githubactions" alt=".Net, NodeJS, Docker, GitHub Actions"/></td>
       <td><img src="https://firebrand.training/media/mt5hiqbn/aws-certified-cloud-practitioner-clf-c02-firebrand.png?width=80&height=80&v=1dba566a051e350" alt/></td>
     </tr>
   </tbody>
