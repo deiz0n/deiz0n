@@ -1,63 +1,130 @@
-# Carlos Eduardo do Nascimento
+<div align="center">
 
-**`Desenvolvedor Full-Stack`**
+<!-- Header animado em onda -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D191D,35:1F3A3D,72:B84B24,100:EE8F34&height=200&section=header&text=Carlos%20Eduardo&fontSize=44&fontColor=FAF3EB&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%40%20Prezensa%20%7C%20AWS%20Certified&descAlignY=62&descSize=16" alt="Banner Carlos Eduardo" />
 
-<p >
-Sou um Desenvolvedor Full-Stack Júnior, com ênfase no back-end, focado na construção de sistemas escaláveis, performáticos e com impacto real no negócio. Tenho experiência prática em todo o ciclo de vida do software, atuando desde a concepção e prototipagem até o deploy final em produção.
+<br />
 
-Na minha primeira experiência, desenvolvi de ponta a ponta uma aplicação web voltada ao auxílio no diagnóstico médico de lesões no tornozelo via ressonância magnética (2D). Fui responsável por todo o fluxo de desenvolvimento, entregando uma ferramenta funcional que utiliza IA para apoiar decisões clínicas.
+<a href="https://www.linkedin.com/in/carlos-eduardo-ns/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://docs.google.com/document/d/1vHSPrK4GMEjmQ-9ZhUN7RWRtyltqfRbd_V91aKIHE88/edit?usp=sharing" target="_blank">
+  <img src="https://img.shields.io/badge/Currículo-181717?style=for-the-badge&logo=googledocs&logoColor=white" alt="Currículo" />
+</a>
+<a href="https://www.credly.com/users/carlos-eduardo-do-nascimento-silva/badges#credly" target="_blank">
+  <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
+</a>
+<a href="mailto:doardo.ns@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-Em minha experiência mais recente, realizei a migração de um sistema de disparos de WhatsApp baseado em N8N para um microserviço. Implementei estratégias de throttling, organização de filas por prioridade e agendamentos de disparos. Essa migração resultou em um aumento de 40% na taxa de sucesso de envios e reduziu gargalos de sobrecarga na gateway interna.
-
-Além disso, em projetos pessoais como o StudFit, foquei na otimização de performance em nível de banco de dados e aplicação. Através da refatoração de queries JPQL e da implementação de camadas de cache com Redis, consegui reduzir a latência de requisições em mais de 80%. Nesse mesmo projeto, desenvolvi uma esteira de integração contínua para deploy na AWS (EC2).
-
-Sou movido pela curiosidade técnica e pela resolução de problemas, sentindo-me confortável tanto em atuar de forma autônoma quanto em colaboração com times ágeis. Meu objetivo principal é seguir desenvolvendo sistemas úteis, acessíveis e que gerem valor real para o usuário final.
-</p>
+</div>
 
 ---
 
-<table align="center">
-  <thead>
-    <tr align="center">
-      <th>💻 Languages</th>
-      <th>🗄️ Databases</th>
-    </tr>
-  </thead>
-  
-  <tbody align="center">
-    <tr>
-      <td><img src="https://skillicons.dev/icons?i=cs,js,ts" alt="csharp, Spring, JavaScript, TypeScript"/></td>
-      <td><img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL, PostgreSQL"/></td>
-    </tr>
-  </tbody>
-  
-  <thead>
-    <tr align="center">
-      <th>⚙️ Frameworks & Tools</th>
-      <th>🏅Certifications</th>
-    </tr>
-  </thead>
-  
-   <tbody align="center">
-    <tr>
-      <td><img src="https://skillicons.dev/icons?i=dotnet,nodejs,react,aws,docker,githubactions" alt=".Net, NodeJS, Docker, GitHub Actions"/></td>
-      <td><img src="https://firebrand.training/media/mt5hiqbn/aws-certified-cloud-practitioner-clf-c02-firebrand.png?width=80&height=80&v=1dba566a051e350" alt/></td>
-    </tr>
-  </tbody>
-</table>
+### Sobre mim
 
-<br>
+Sou Desenvolvedor Full-Stack com **ênfase em back-end**, focado em construir sistemas escaláveis, confiáveis e orientados a impacto real de negócio. Atuo de ponta a ponta — da arquitetura de APIs e bancos de dados à interface web e deploy em nuvem — unindo boas práticas de engenharia de software, observabilidade e **Spec-Driven Development com agentes de IA**.
+
+---
+
+### Destaques & Impacto
+
+- **Prezensa People Tech — Copiloto de Vendas com IA (Atual)**
+  Desenvolvimento de ponta a ponta do copiloto de vendas (CVL) utilizado por **+100 vendedores na Leo Madeiras**, transformando conversas do WhatsApp Web em orçamentos e pedidos integrados ao sistema legado. Atuação em APIs **.NET / ASP.NET Core**, front-end **React + TypeScript**, otimização com consultas paralelas/cache e fluxos assistidos por IA.
+
+- **Straloo — Arquitetura de Mensageria em Microsserviços**
+  Liderança na migração do fluxo de disparos via WhatsApp (Meta API) de automações em n8n para um microsserviço em **NestJS + TypeScript**, com filas de prioridade em MongoDB e estratégias de throttling — resultando em **+40% na taxa de sucesso** de envios.
+
+- **LDS (P&D) — Engenharia Comportamental de Agentes de IA**
+  Pesquisa aplicada no projeto AutoQuizz, estruturando personas, fluxos de decisão e limites operacionais para execuções seguras, previsíveis e auditáveis de agentes de IA.
+
+- **Cloud, SRE & Performance (Able2Cloud · Compass UOL · Projetos)**
+  Experiência com confiabilidade de serviços (SRE), microsserviços em **AWS** e otimização de performance em banco de dados e cache (**Redis**), alcançando **redução superior a 80% na latência** de requisições (StudFit) com pipelines de CI/CD.
+
+- **IFCE (PIBITI / CNPq) — IA Aplicada à Saúde**
+  Desenvolvimento completo de aplicação web (**Django + MobileNetV2 + HTMX**) para auxílio ao diagnóstico clínico de lesões no tornozelo a partir de imagens de ressonância magnética 2D.
+
+---
+
+### Stack Tecnológica
 
 <div align="center">
-  <a href="https://docs.google.com/document/d/1vHSPrK4GMEjmQ-9ZhUN7RWRtyltqfRbd_V91aKIHE88/edit?usp=sharing" alt="Currículo">
-  <img src="https://img.shields.io/badge/-curriculo-000000?style=for-the-badge&logo=googledocs&logoColor=white" target="_blank"></a>
-  
-  <a href="mailto:doardo.ns@gmail.com" alt="Email">
-  <img src="https://img.shields.io/badge/email-DE3163?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  
-  <a href="https://www.linkedin.com/in/carlos-eduardo-ns/" target="_blank" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 
-  <a href="https://www.credly.com/users/carlos-eduardo-do-nascimento-silva/badges#credly" target="_blank" alt="Credly">
-  <img src="https://img.shields.io/badge/-credly-008000?style=for-the-badge&logo=credly&logoColor=white" target="_blank"></a>
+| Categoria | Tecnologias |
+| :--- | :---: |
+| **Linguagens** | <img src="https://skillicons.dev/icons?i=cs,ts,js,py" alt="C#, TypeScript, JavaScript, Python" /> |
+| **Back-End & Front-End** | <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,react,tailwind,electron" alt=".NET, Node.js, NestJS, React, Tailwind CSS, Electron" /> |
+| **Dados & Cache** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis" /> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,azure" alt="AWS, Docker, GitHub Actions, Azure" /> |
+
 </div>
+
+---
+
+### Formação Acadêmica
+
+<table>
+  <tr>
+    <td align="center" width="90">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Instituto_Federal_Marca_2015.svg" width="44" alt="Logo IFCE" />
+    </td>
+    <td>
+      <strong>Bacharelado em Sistemas de Informação</strong><br />
+      Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE) · 2021 – 2026
+    </td>
+  </tr>
+</table>
+
+---
+
+### Certificações
+
+<table>
+  <tr>
+    <td align="center" width="90">
+      <a href="https://www.credly.com/users/carlos-eduardo-do-nascimento-silva/badges#credly" target="_blank">
+        <img src="https://firebrand.training/media/mt5hiqbn/aws-certified-cloud-practitioner-clf-c02-firebrand.png?width=80&height=80&v=1dba566a051e350" width="64" alt="AWS Certified Cloud Practitioner" />
+      </a>
+    </td>
+    <td colspan="3">
+      <strong>AWS Certified Cloud Practitioner (CLF-C02)</strong><br />
+      Amazon Web Services (AWS)
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" alt="Anthropic" />
+    </td>
+    <td width="280">
+      <strong>Claude 101</strong><br />
+      Anthropic
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" alt="Anthropic" />
+    </td>
+    <td width="280">
+      <strong>Claude Code 101</strong><br />
+      Anthropic
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" alt="Anthropic" />
+    </td>
+    <td width="280">
+      <strong>Claude Code in Action</strong><br />
+      Anthropic
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" alt="Anthropic" />
+    </td>
+    <td width="280">
+      <strong>Claude Platform 101</strong><br />
+      Anthropic
+    </td>
+  </tr>
+</table>
+
+<!-- Footer animado em onda -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EE8F34,28:B84B24,65:1F3A3D,100:0D191D&height=100&section=footer" alt="Footer Wave" />
